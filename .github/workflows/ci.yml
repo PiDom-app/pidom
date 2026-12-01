@@ -82,7 +82,7 @@ jobs:
           node-version: 22
           cache: npm
 
-      - uses: expo/expo-github-action@c7b66a9c327a43a8fa7c0158e7f30d6040d2481e
+      - uses: expo/expo-github-action@5273c2136bd09c2a341fe3340d3e767ce5a13015
         with:
           eas-version: 23.2.0
           token: ${{ secrets.EXPO_TOKEN }}
