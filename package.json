@@ -39,7 +39,7 @@
     "@react-native-google-signin/google-signin": "^16.1.4",
     "@shopify/flash-list": "2.3.2",
     "convex": "^1.45.0",
-    "convex-helpers": "^0.1.123",
+    "convex-helpers": "^0.1.140",
     "expo": "~57.0.22",
     "expo-clipboard": "~57.0.2",
     "expo-constants": "~57.0.17",
